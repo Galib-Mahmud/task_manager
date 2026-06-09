@@ -1,0 +1,28 @@
+name: task_manager
+description: A Task Manager app with GetX, Hive, and clean architecture.
+# My name is Galib Mahmud.Task submit email: galibmahmud.ducse@gmail.com
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get:
+  hive:
+  hive_flutter:
+  http:
+  flutter_screenutil:
+  cupertino_icons:
+  uuid:
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints:
+  hive_generator:
+  build_runner:
+
+flutter:
+  uses-material-design: true
