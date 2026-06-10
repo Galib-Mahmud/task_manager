@@ -1,17 +1,37 @@
-# task
+# Task Manager — Flutter App
 
-A new Flutter project.
+## Requirements
+- Flutter SDK (stable) → [flutter.dev](https://flutter.dev/docs/get-started/install)
+- For Android: Android Studio + USB debugging enabled on device
+- For iOS: Xcode + Apple Developer account
 
-## Getting Started
+## Run on Android
 
-This project is a starting point for a Flutter application.
+bash
+flutter pub get
+flutter run
 
-A few resources to get you started if this is your first Flutter project:
+Plug in your Android device → enable **USB Debugging** (Settings → Developer Options) → done.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Run on iOS
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+bash
+flutter pub get
+open ios/Runner.xcworkspace   # opens Xcode
+
+In Xcode → select your device → set your Apple ID under **Signing & Capabilities** → hit ▶ Run.
+
+Or from terminal:
+bash
+flutter run
+
+## Build Release APK (Android)
+bash
+flutter build apk --release
+Output: `build/app/outputs/flutter-apk/app-release.apk`
+
+## Build Release IPA (iOS)
+
+bash
+flutter build ipa --release
+
